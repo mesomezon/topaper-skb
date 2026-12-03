@@ -1,0 +1,4 @@
+migmix-2p-regular.ttf と migmix-2p-bold.ttf は MigMix 2P です。
+M+ FONTS PROJECT と IPAゴシックを組み合わせたフォントで、ファイル名は変えていません。
+IPA Font License v1.0 に従います。ライセンスは IPA_Font_License_Agreement_v1.0.txt です。
+配布元は http://mix-mplus-ipa.osdn.jp/ です。
