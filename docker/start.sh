@@ -11,6 +11,7 @@ port="${PORT:-10000}"
 sed "s/__PORT__/${port}/" /etc/nginx/sites-available/default > /tmp/nginx.conf
 mv /tmp/nginx.conf /etc/nginx/sites-available/default
 
+php artisan package:discover --ansi
 php artisan config:cache
 php artisan view:cache
 php artisan migrate --force
